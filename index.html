@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FUJIYAMA GLAMPING RESORT 星凪 - HOSHINAGI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Noto+Sans+JP:wght@300;400;500&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-inner">
+            <a href="#" class="logo">
+                <span class="logo-en">HOSHINAGI</span>
+                <span class="logo-jp">星凪</span>
+            </a>
+            <nav class="nav">
+                <a href="#concept">Concept</a>
+                <a href="#rooms">Rooms</a>
+                <a href="#dining">Dining</a>
+                <a href="#experience">Experience</a>
+                <a href="#access">Access</a>
+            </nav>
+            <button class="reserve-btn js-open-modal">ご予約・空室検索</button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <p class="hero-sub">FUJIYAMA GLAMPING RESORT</p>
+            <h1 class="hero-title">空と森と、<br>富士に抱かれる夜。</h1>
+        </div>
+        <div class="scroll-down">
+            <span>SCROLL</span>
+        </div>
+    </section>
+
+    <!-- Concept Section -->
+    <section id="concept" class="section concept">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-en">Concept</span>
+                <h2 class="section-jp">何もしない贅沢を、富士の麓で。</h2>
+            </div>
+            <div class="concept-grid">
+                <div class="concept-text">
+                    <p>都会の喧騒を離れ、ただ風の音と焚き火の揺らぎに身を委ねる。<br>山梨県・山中湖の高台に佇む「星凪（HOSHINAGI）」は、大人のための極上のプライベート・グランピングリゾートです。</p>
+                    <p>目の前にそびえる雄大な富士山と、木々の香りに包まれる空間で、あなただけの特別な時間をお過ごしください。</p>
+                </div>
+                <div class="concept-features">
+                    <div class="feature-item">
+                        <h3>01. 絶景のロケーション</h3>
+                        <p>全棟から富士山と豊かな森を一望。刻々と表情を変える空の色をお楽しみいただけます。</p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>02. プライベート空間</h3>
+                        <p>敷地内にわずか8棟のみの贅沢な配置。誰にも邪魔されない静寂のひとときを。</p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>03. 地産地消のガストロノミー</h3>
+                        <p>甲州ワインビーフや旬の地元野菜を、こだわりのダッチオーブンやBBQスタイルで。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms Section -->
+    <section id="rooms" class="section rooms">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-en">Rooms</span>
+                <h2 class="section-jp">客室のご案内</h2>
+            </div>
+            
+            <!-- Tabs -->
+            <div class="tab-list">
+                <button class="tab-btn active" data-target="room-1">スイートドーム</button>
+                <button class="tab-btn" data-target="room-2">フォレストキャビン</button>
+                <button class="tab-btn" data-target="room-3">ロータスベルテント</button>
+            </div>
+
+            <!-- Tab Contents -->
+            <div class="tab-content-container">
+                <div id="room-1" class="tab-content active">
+                    <div class="room-grid">
+                        <div class="room-info">
+                            <h3>スイートドーム（富士山ビュー）</h3>
+                            <p class="room-desc">大きく開いた窓から富士山を独り占めできる最上級ドームテント。専用の露天ジャグジーと焚き火スペースを備えたラグジュアリー仕様です。</p>
+                            <ul class="room-specs">
+                                <li><strong>定員:</strong> 2〜4名</li>
+                                <li><strong>広さ:</strong> テント内 38平米 ＋ ウッドデッキ</li>
+                                <li><strong>設備:</strong> キングベッド / 専用露天風呂 / 冷暖房完備 / Wi-Fi</li>
+                            </ul>
+                            <button class="btn-primary js-open-modal" data-room="suite">この客室を予約する</button>
+                        </div>
+                        <div class="room-image-box">
+                            <div class="room-placeholder-img suite-bg"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="room-2" class="tab-content">
+                    <div class="room-grid">
+                        <div class="room-info">
+                            <h3>フォレストキャビン（愛犬同伴可）</h3>
+                            <p class="room-desc">豊かな木々に囲まれた、木の温もりあふれるキャビンタイプ。プライベートドッグラン付きで、大切な愛犬と一緒に自然を満喫できます。</p>
+                            <ul class="room-specs">
+                                <li><strong>定員:</strong> 2〜3名（小型犬〜大型犬OK）</li>
+                                <li><strong>広さ:</strong> キャビン 32平米 ＋ プライベートドッグラン</li>
+                                <li><strong>設備:</strong> セミダブルベッド2台 / ペット用アメニティ完備 / 冷暖房</li>
+                            </ul>
+                            <button class="btn-primary js-open-modal" data-room="forest">この客室を予約する</button>
+                        </div>
+                        <div class="room-image-box">
+                            <div class="room-placeholder-img forest-bg"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="room-3" class="tab-content">
+                    <div class="room-grid">
+                        <div class="room-info">
+                            <h3>ロータスベルテント（グランピング体験）</h3>
+                            <p class="room-desc">玉ねぎ型の美しいシルエットが特徴のコットンテント。ノスタルジックな雰囲気の中で、夜は満天の星空を間近に感じられます。</p>
+                            <ul class="room-specs">
+                                <li><strong>定員:</strong> 2名</li>
+                                <li><strong>広さ:</strong> テント内 25平米</li>
+                                <li><strong>設備:</strong> ダブルベッド / サーモスタット完備 / 屋根付きダイニング</li>
+                            </ul>
+                            <button class="btn-primary js-open-modal" data-room="lotus">この客室を予約する</button>
+                        </div>
+                        <div class="room-image-box">
+                            <div class="room-placeholder-img lotus-bg"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Amenities Accordion -->
+            <div class="amenities-section">
+                <h3>アメニティ・設備について</h3>
+                <div class="accordion">
+                    <div class="accordion-item">
+                        <button class="accordion-header">客室アメニティは何がありますか？ <span class="icon">+</span></button>
+                        <div class="accordion-body">
+                            <p>オーガニックシャンプー、コンディショナー、ボディソープ、バスタオル、フェイスタオル、ナイトウェア、歯ブラシセット、スキンケアセットをご用意しております。</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-header">雨天の場合でもBBQや食事は楽しめますか？ <span class="icon">+</span></button>
+                        <div class="accordion-body">
+                            <p>全棟に屋根付きの専用ダイニングスペースを完備しているため、雨や風を気にせず快適に本格グランピングBBQをお楽しみいただけます。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dining Section -->
+    <section id="dining" class="section dining">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-en">Dining</span>
+                <h2 class="section-jp">山梨の恵みを味わう、極上のBBQ</h2>
+            </div>
+            <div class="dining-content">
+                <p>甲州ワインビーフのジューシーなステーキや、富士桜ポーク、朝採れ高原野菜など、山梨ならではの厳選食材をご用意。スキレットやダッチオーブンを使ったアウトドアクッキングをお手軽に体験できます。ソムリエが選定した山梨県産ワインとのペアリングも格別です。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-en">Experience</span>
+                <h2 class="section-jp">星凪での過ごし方（モデルスケジュール）</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <span class="time">15:00</span>
+                    <div class="timeline-content">
+                        <h4>チェックイン</h4>
+                        <p>ウェルカムドリンクを飲みながら、自然に囲まれたフロント棟でリラックス。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <span class="time">17:00</span>
+                    <div class="timeline-content">
+                        <h4>焚き火とアペリティフ</h4>
+                        <p>プライベートデッキで火を灯し、夕暮れに染まる富士山を眺めながらワイングラスを傾ける。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <span class="time">19:00</span>
+                    <div class="timeline-content">
+                        <h4>ディナータイム</h4>
+                        <p>ダッチオーブンを使った本格グランピングBBQ。星空の下で贅沢なディナーを堪能。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <span class="time">21:00</span>
+                    <div class="timeline-content">
+                        <h4>星空観測とリラックス</h4>
+                        <p>街の明かりが届かない高台だからこそ見える満天の星空。焚き火の炎を見つめる静寂の時間。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Access Section -->
+    <section id="access" class="section access">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-en">Access</span>
+                <h2 class="section-jp">アクセス</h2>
+            </div>
+            <div class="access-grid">
+                <div class="access-info">
+                    <h3>FUJIYAMA GLAMPING RESORT 星凪</h3>
+                    <p>〒401-0501 山梨県南都留郡山中湖村平野 1234<br>TEL: 0555-XX-XXXX</p>
+                    <div class="access-route">
+                        <h4>お車でお越しの場合</h4>
+                        <p>中央自動車道「河口湖IC」より約25分、または東富士五湖道路「山中湖IC」より約15分（無料駐車場完備）。</p>
+                    </div>
+                    <div class="access-route">
+                        <h4>高速バスでお越しの場合</h4>
+                        <p>「バスタ新宿」より中央高速バスで約100分、「山中湖平野」下車、タクシーで約5分。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-logo">FUJIYAMA GLAMPING RESORT 星凪</p>
+            <p class="copyright">&copy; 2026 HOSHINAGI All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating Reserve Button -->
+    <div class="floating-reserve">
+        <button class="js-open-modal">空室検索・ご予約</button>
+    </div>
+
+    <!-- Reservation Modal -->
+    <div id="reservationModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close js-close-modal">&times;</button>
+            <h2>宿泊予約・料金シミュレーション</h2>
+            <form id="reservationForm">
+                <div class="form-group">
+                    <label>ご宿泊日</label>
+                    <input type="date" id="checkinDate" value="2026-11-20" required>
+                </div>
+                <div class="form-group">
+                    <label>客室タイプ</label>
+                    <select id="roomType">
+                        <option value="suite">スイートドーム（2名〜）</option>
+                        <option value="forest">フォレストキャビン（2名〜）</option>
+                        <option value="lotus">ロータスベルテント（2名）</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>ご宿泊人数</label>
+                    <select id="guestCount">
+                        <option value="2">2名様</option>
+                        <option value="3">3名様</option>
+                        <option value="4">4名様</option>
+                    </select>
+                </div>
+                <div class="price-box">
+                    <span>ご参考料金（1泊2食付・税込）:</span>
+                    <strong id="totalPrice">¥72,000</strong>
+                </div>
+                <button type="submit" class="btn-submit">この内容で予約手続きへ進む</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
